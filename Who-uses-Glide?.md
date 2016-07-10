@@ -8,7 +8,7 @@ _Please keep in alphabetical order by organization name._
 * EMC ([ref](https://github.com/emccode/rexray), [ref](https://github.com/emccode/libstorage))
 * Hewlett Packard Enterprise
 * Microsoft ([ref](https://github.com/Azure/go-autorest), [ref](https://github.com/Azure/azure-sdk-for-go))
-* Pivatol ([ref](https://github.com/pivotalservices/gtils))
+* Pivotal ([ref](https://github.com/pivotalservices/gtils))
 * Red Hat ([ref](https://github.com/gluster/glusterd2))
 * SpectoLabs ([ref](https://github.com/SpectoLabs/hoverfly), [ref](https://github.com/SpectoLabs/twitter-app))
 * Uber ([ref](https://github.com/uber/jaeger-client-go), [ref](https://github.com/uber/ringpop-go))
