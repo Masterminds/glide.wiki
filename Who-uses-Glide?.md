@@ -12,4 +12,5 @@ _Please keep in alphabetical order by organization name._
 * Red Hat ([ref](https://github.com/gluster/glusterd2))
 * SpectoLabs ([ref](https://github.com/SpectoLabs/hoverfly), [ref](https://github.com/SpectoLabs/twitter-app))
 * Uber ([ref](https://github.com/uber/jaeger-client-go), [ref](https://github.com/uber/ringpop-go))
+* wercker ([ref](https://github.com/wercker/journalhook))
 
