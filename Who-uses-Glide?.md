@@ -1,9 +1,11 @@
-This page attempts to document organizations using Glide. It's currently incomplete and in the process of being built.
+This page attempts to document organizations using Glide.
+
+_Note, this is incomplete and currently being created. This is not exhaustive or complete._
 
 _Please keep in alphabetical order by organization name._
 
 * 18F ([ref](https://github.com/18F/cg-deck))
-* Cloud Native Computing Foundation ([ref](https://github.com/kubernetes/helm))
+* Cloud Native Computing Foundation (CNCF) ([ref](https://github.com/kubernetes/helm))
 * CoreOS ([ref](https://github.com/coreos/clair))
 * Deis ([ref](https://github.com/deis/workflow-manager), [ref](https://github.com/deis/router), and more)
 * EMC ([ref](https://github.com/emccode/rexray), [ref](https://github.com/emccode/libstorage))
