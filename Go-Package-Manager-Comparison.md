@@ -4,9 +4,10 @@ This table looks at features across several of the popular ones to see how they 
 
 | |Glide|GB|Godep|Govendor|
 |:----------------|:-------|:-------|:------|:------|
-|Semantic Versions|&#x2713;|&#x2713;|&#x2715;|&#x2715;|
+|Semantic Versions|&#x2713;|&#x2713;|&#x2715;|&#x2713;|
 |Semantic Version Ranges|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
 |Resolves dependency trees including versions|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
+|Uses common range syntax (similar to PHP, JavaScript, etc)|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
 |Tries to import from other package managers|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
 |Copies from the `GOPATH`*|&#x2715;|&#x2715;|&#x2713;|&#x2713;|
 |Works with the `go` toolchain|&#x2713;|&#x2715;|&#x2713;|&#x2713;|
