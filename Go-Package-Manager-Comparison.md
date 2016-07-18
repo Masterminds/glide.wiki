@@ -6,6 +6,7 @@ This table looks at features across several of the popular ones to see how they 
 |:----------------|:-------|:-------|:------|:------|
 |Semantic Versions|&#x2713;|&#x2713;|&#x2715;|&#x2715;|
 |Semantic Version Ranges|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
+|Resolves dependency trees including versions|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
 |Tries to import from other package managers|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
 |Copies from the `GOPATH`*|&#x2715;|&#x2715;|&#x2713;|&#x2713;|
 |Works with the `go` toolchain|&#x2713;|&#x2715;|&#x2713;|&#x2713;|
