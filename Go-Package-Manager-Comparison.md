@@ -15,7 +15,7 @@ This table looks at features across several of the popular ones to see how they 
 |Allows package/version checked into VCS or installed on demand|&#x2713;|&#x2713;|&#x2715;|&#x2715;|
 |Aliased repos (e.g., using forks)|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
 |Plugin extensibility model|&#x2713;|&#x2713;|&#x2715;|&#x2715;|
-|Supports deleting unused repos for cleanup (opt-in)|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
+|Supports deleting unused repos for cleanup (opt-in)|&#x2713;|&#x2715;|&#x2715;|&#x2713;|
 
 
 \* Glide keeps the imports separate from the `GOPATH` so there's no accidental changes there that could cascade into applications using the package.
