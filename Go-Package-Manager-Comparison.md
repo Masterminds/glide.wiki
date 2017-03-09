@@ -12,8 +12,8 @@ This table looks at features across several of the popular ones to see how they 
 |Copies from the `GOPATH`*|&#x2715;|&#x2715;|&#x2713;|&#x2713;|
 |Works with the `go` toolchain|&#x2713;|&#x2715;|&#x2713;|&#x2713;|
 |Locks for reproducible builds|&#x2713;|&#x2713;|&#x2713;|&#x2713;|
-|Allows package/version checked into VCS or installed on demand|&#x2713;|&#x2713;|&#x2715;|&#x2715;|
-|Aliased repos (e.g., using forks)|&#x2713;|&#x2715;|&#x2715;|&#x2715;|
+|Allows package/version checked into VCS or installed on demand|&#x2713;|&#x2713;|&#x2715;|&#x2713;|
+|Aliased repos (e.g., using forks)|&#x2713;|&#x2715;|&#x2715;|&#x2713;|
 |Plugin extensibility model|&#x2713;|&#x2713;|&#x2715;|&#x2715;|
 |Supports deleting unused repos for cleanup (opt-in)|&#x2713;|&#x2715;|&#x2715;|&#x2713;|
 
